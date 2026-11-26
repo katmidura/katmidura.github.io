@@ -5,6 +5,10 @@ body {
     font-size: 16px;
 }
 
+.case-study main {
+    padding: 256px;
+}
+
 @media screen and (min-width: 800px) {
     
     
@@ -18,7 +22,6 @@ header {
     padding: 32px;
     display: grid;
     place-items: center;
-    font-size: 1.5rem;
 }
 
 .site-header {
@@ -57,7 +60,6 @@ a:visited {
     transition: all 0.2s ease-out;
     gap: 16px;
     width: 270px;
-    font-size: 1.5rem;
 }
 
 .nav-button:hover {
@@ -76,15 +78,38 @@ a:visited {
 }
 
 .tea-text h1 {
-    font-size: 3rem;
+
 }
 
 .tea-text p {
-    font-size: 1.5rem;
+
+}
+
+
+
+.case-study-hero {
+    display: flex;
+    gap: 32px;
+}
+
+.project-meta {
+    display: flex;
+    
+}
+
+.meta-overview {
+
+}
+
+.meta-info-group {
+
+}
+
+.meta-info {
+
 }
 
 footer {
-    position: fixed;
   left: 0;
   bottom: 0;
   width: 100%;

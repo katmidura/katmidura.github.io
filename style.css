@@ -88,7 +88,6 @@ a:visited {
 
 
 .case-study-hero {
-    display: flex;
     gap: 32px;
 }
 
@@ -109,6 +108,10 @@ a:visited {
 
 }
 
+.case-study-hero {
+    
+}
+
 footer {
   left: 0;
   bottom: 0;
@@ -127,9 +130,7 @@ footer a {
     text-decoration: none;
 }
 
-.case-study-hero {
-    background-color: whitesmoke;
-}
+
 
 .bg-img {
     position: absolute;

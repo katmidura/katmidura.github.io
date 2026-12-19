@@ -5,8 +5,8 @@ body {
     font-size: 16px;
 }
 
-.case-study main {
-    padding: 256px;
+main {
+    padding: 128px 256px 128px 256px;
 }
 
 @media screen and (min-width: 800px) {
@@ -24,7 +24,7 @@ header {
     place-items: center;
 }
 
-.site-header {
+.site-header-index {
     display: grid;   
     width: 100%;   
 }
@@ -38,6 +38,22 @@ header {
 nav ul {
     list-style-type: none;
 }
+
+.site-header {
+  position: relative;
+}
+
+.other-nav {
+  position: fixed;
+  top: 30px;
+  left: 30px;
+}
+
+.other-nav-list {
+  position: static;
+}
+
+
 
 .main-nav a {
     display: block;

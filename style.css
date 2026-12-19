@@ -4,8 +4,7 @@ body {
     position: relative;
     font-size: 16px;
 }
-
-main {
+.about-me main{
     padding: 128px 256px 128px 256px;
 }
 
@@ -91,17 +90,10 @@ a:visited {
     width: 33%;
     left: 33%;
     color: #2C4E4D;
+    background-image: url("/images/tea-1.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
 }
-
-.tea-text h1 {
-
-}
-
-.tea-text p {
-
-}
-
-
 
 .case-study-hero {
     gap: 32px;
@@ -144,10 +136,4 @@ footer a {
     text-decoration: none;
 }
 
-
-
-.bg-img {
-    position: absolute;
-    top: 96px;
-    z-index: -1;
-}
+a { text-decoration: none; }
